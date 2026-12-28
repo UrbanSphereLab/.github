@@ -24,7 +24,7 @@
   <a href="https://github.com/UrbanSphereLab/.github/issues/new?template=idea.yml"><img src="https://raw.githubusercontent.com/UrbanSphereLab/.github/main/brand/cards/your-idea.webp" width="49.2%" alt="你的想法：提议一个新项目，或加入现有项目"></a>
 </p>
 
-其中，[Code2City](https://code2city.pages.dev/) 现在就可以在浏览器里游玩，[UrbanGround](https://urbanground.github.io/) 已经公开代码，其他项目也会陆续发布。你可以在各自的仓库中关注它们的进展：[Code2City](https://github.com/UrbanSphereLab/Code2City/blob/main/docs/README_zh.md)、[UrbanGround](https://github.com/UrbanGround/UrbanGround)、[UrbanDev](https://github.com/UrbanSphereLab/UrbanDev/blob/main/docs/README_zh.md)、[UrbanOdyssey](https://github.com/UrbanSphereLab/UrbanOdyssey/blob/main/docs/README_zh.md)、[UrbanBlender](https://github.com/UrbanSphereLab/UrbanBlender/blob/main/docs/README_zh.md)、[UrbanSimulation](https://github.com/UrbanSphereLab/UrbanSimulation/blob/main/docs/README_zh.md)和 [Urban Last Exam](https://github.com/UrbanSphereLab/Urban-Last-Exam/blob/main/docs/README_zh.md)。
+点击图片即可进入各个项目的仓库。[Code2City](https://code2city.pages.dev/) 现在就可以在浏览器里游玩，[UrbanGround](https://urbanground.github.io/) 已经公开代码，其他项目也会陆续发布。
 
 ## 参与共建
 

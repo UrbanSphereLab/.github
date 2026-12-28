@@ -24,7 +24,7 @@
   <a href="https://github.com/UrbanSphereLab/.github/issues/new?template=idea.yml"><img src="https://raw.githubusercontent.com/UrbanSphereLab/.github/main/brand/cards/your-idea.webp" width="49.2%" alt="Your idea: suggest a project, or join one of ours"></a>
 </p>
 
-[Code2City](https://code2city.pages.dev/) can be played in your browser right now, and [UrbanGround](https://urbanground.github.io/) has already released its code. The other projects are on their way, and you can follow each of them in its repository: [Code2City](https://github.com/UrbanSphereLab/Code2City), [UrbanGround](https://github.com/UrbanGround/UrbanGround), [UrbanDev](https://github.com/UrbanSphereLab/UrbanDev), [UrbanOdyssey](https://github.com/UrbanSphereLab/UrbanOdyssey), [UrbanBlender](https://github.com/UrbanSphereLab/UrbanBlender), [UrbanSimulation](https://github.com/UrbanSphereLab/UrbanSimulation) and [Urban Last Exam](https://github.com/UrbanSphereLab/Urban-Last-Exam).
+Each picture leads to the repository of a project. [Code2City](https://code2city.pages.dev/) can already be played in your browser, and [UrbanGround](https://urbanground.github.io/) has released its code. The other projects will follow.
 
 ## Build with us
 
