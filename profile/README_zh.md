@@ -28,7 +28,7 @@
 
 ## 参与共建
 
-Code2City 正在面向所有人征集想法。无论是一座新城市、一种新玩法，还是一处需要改正的细节，点击下面的图片就可以告诉我们，不需要会写代码。
+Code2City 正在面向所有人征集想法。无论你想到的是一座新城市、一种新玩法，还是发现了需要改正的细节，都可以点击下面的图片告诉我们。不会写代码也没关系。
 
 <p align="center">
   <a href="https://github.com/UrbanSphereLab/Code2City/issues/new?template=new-city.yml"><img src="https://raw.githubusercontent.com/UrbanSphereLab/Code2City/main/assets/add-city.webp" width="32.6%" alt="提议一座新城市"></a>
