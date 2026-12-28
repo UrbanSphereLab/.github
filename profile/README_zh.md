@@ -28,7 +28,7 @@
 
 ## 参与 Code2City 共创
 
-Code2City 向所有人开放共创。
+Code2City 向所有人开放共创。你可以带来一座熟悉的城市、一种新的玩法、一个任务或一处场景，也可以在它的基础上做出自己的版本。
 
 <p align="center">
   <a href="https://github.com/UrbanSphereLab/Code2City/issues/new?template=new-city.yml"><img src="https://raw.githubusercontent.com/UrbanSphereLab/Code2City/main/assets/add-city.webp" width="32.6%" alt="提议一座新城市"></a>

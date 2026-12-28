@@ -28,7 +28,7 @@
 
 ## Build Code2City with us
 
-Code2City grows with its community.
+Code2City grows with its community. Bring a city you know, a new way to play, a task or a scene, or create a version of your own.
 
 <p align="center">
   <a href="https://github.com/UrbanSphereLab/Code2City/issues/new?template=new-city.yml"><img src="https://raw.githubusercontent.com/UrbanSphereLab/Code2City/main/assets/add-city.webp" width="32.6%" alt="Propose a new city"></a>
