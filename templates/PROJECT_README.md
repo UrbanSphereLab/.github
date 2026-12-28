@@ -1,38 +1,31 @@
-<!-- The skeleton of every UrbanSphere project. Fill in what is in CAPITALS, drop what you do not need, keep the order. -->
+<!-- The starting point for the page of an UrbanSphere project. Replace the text in CAPITALS and leave out what you do not need. Let pictures lead, and write in full, natural sentences. -->
 
 <p align="center">
-  <img src="assets/banner.png" width="100%" alt="PROJECT: ONE LINE THAT SAYS WHAT IT IS">
+  <img src="assets/banner.webp" width="100%" alt="PROJECT: ONE LINE THAT SAYS WHAT IT IS">
 </p>
 
-<p align="center"><b>English</b> · <a href="README_zh.md">简体中文</a></p>
+<p align="center"><b>English</b> · <a href="docs/README_zh.md">简体中文</a></p>
 
-<p align="center">
-  <a href="LINK"><img src="https://img.shields.io/badge/Project-Page-e0a458?style=flat-square&labelColor=14191f" alt="Project page"></a>
-  <a href="LINK"><img src="https://img.shields.io/badge/Talk-Discussions-e0a458?style=flat-square&labelColor=14191f" alt="Discussions"></a>
-</p>
+TWO OR THREE SENTENCES ABOUT WHAT THE PROJECT IS, WHAT PEOPLE CAN DO WITH IT, AND WHY IT MATTERS.
 
-TWO OR THREE SENTENCES: WHAT IT IS, WHAT ONE CAN DO WITH IT, WHY IT MATTERS.
-
-<!-- A PICTURE OR A SHORT MOVING PICTURE THAT SHOWS IT AT WORK -->
+<!-- A PICTURE OR A SHORT CLIP THAT SHOWS IT AT WORK -->
 
 ## Try it
 
-THE SHORTEST WAY FROM THIS PAGE TO SEEING IT RUN.
+THE EASIEST WAY TO SEE IT RUNNING.
 
-## What is inside
+## What it can do
 
-PICTURES FIRST, A LINE FOR EACH.
+A FEW PICTURES, EACH WITH A SENTENCE.
 
 ## Take part
 
-| You bring | Start here |
-|---|---|
-| WHAT PEOPLE CAN ADD | LINK TO THE FORM |
+WHAT PEOPLE CAN CONTRIBUTE, WITH A LINK TO THE RIGHT FORM.
 
 ## Sources and licence
 
-WHOSE DATA AND WORK IT RESTS ON, AND WHAT OTHERS MAY DO WITH IT.
+WHOSE DATA AND WORK THE PROJECT BUILDS ON, AND HOW OTHERS MAY USE IT.
 
 ---
 
-<p align="center">A project of <a href="https://github.com/UrbanSphereLab">UrbanSphere</a></p>
+<p align="center"><b><a href="https://github.com/UrbanSphereLab">UrbanSphere</a></b></p>

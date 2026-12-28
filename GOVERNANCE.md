@@ -2,72 +2,28 @@
 
 ## English
 
-### Who does what
+Every project in UrbanSphere is looked after by its own maintainers. They answer proposals, decide what goes in, and keep the project in good shape. The UrbanSphere team takes care of what the projects share: the name, the look, the common rules, and which projects belong to the family. People who contribute well over a longer time may be invited to become maintainers.
 
-- **Contributors** are all who propose, discuss, test or make something.
-- **Maintainers** look after a project. They answer proposals, decide what goes in, and keep the project in good shape.
-- **The UrbanSphere team** looks after the whole: the brand, the common rules, and which projects belong to it.
+### How we decide on proposals
 
-Those who contribute well over a longer time may be invited to become maintainers.
+A new proposal carries the label `proposal`, and everyone is free to comment on it. When a maintainer agrees, it becomes `accepted`, and the issue says what will be made and by whom. While somebody is working on it, it is marked as `in progress`.
 
-### The way of a proposal
+We ask whether a proposal fits the project, whether it is true to the place, whether the material may be used, and whether we can look after it in the long run. If we decide against it, we explain why, and we are happy to look at it again when things have changed. When opinions differ, we first try to find common ground in the issue. If that is not possible, the maintainers of the project decide and give their reasons.
 
-| Label | What it means |
-|---|---|
-| `proposal` | New. Everybody may comment. |
-| `accepted` | A maintainer has agreed. The issue says what is to be made and by whom. |
-| `in progress` | Somebody is working on it. |
-| *closed as completed* | Done. The issue links to the result. |
+### How a new project joins
 
-If we do not take up a proposal, we say why. That is no judgement of the idea, and it can be opened again when something has changed.
-
-We look at four things: does it fit the project, is it true to the place, may it be used, and can it be looked after in the long run?
-
-When opinions differ, we try to agree in the issue. If that does not work, the maintainers of the project decide and write down their reasons.
-
-### New projects
-
-A project can join UrbanSphere when it
-
-1. asks a question about cities, or about people and agents in them;
-2. has at least one person who looks after it;
-3. can be explained to a stranger on one page;
-4. follows the common [code of conduct](CODE_OF_CONDUCT.md) and [look](brand/README.md).
-
-It starts from the [project template](templates/PROJECT_README.md) and appears on our front page once there is something to see.
+UrbanSphere is open to projects that study cities, or people and agents in them. A new project needs at least one person who looks after it, and a page that explains it to someone from outside. It follows the common [code of conduct](CODE_OF_CONDUCT.md) and [look](brand/README.md), starts from the [project template](templates/PROJECT_README.md), and gets a card on our front page, the same size as all others.
 
 ## 简体中文
 
-### 分工
+UrbanSphere 的每个项目都由自己的维护者负责。他们回应提议，决定采纳哪些内容，并让项目保持良好的状态。各个项目共同的部分，包括名称、视觉风格、共同规则，以及哪些项目加入进来，则由 UrbanSphere 团队负责。长期做出优秀贡献的人，可能会受邀成为维护者。
 
-- **贡献者**：所有提出想法、参与讨论、测试或制作内容的人。
-- **维护者**：负责一个具体项目，回应提议，决定采纳哪些内容，并让项目保持良好状态。
-- **UrbanSphere 团队**：负责整体，包括品牌、共同规则，以及哪些项目加入进来。
+### 如何决定是否采纳
 
-长期做出优秀贡献的人，可能会受邀成为维护者。
+新的提议会带有 `proposal` 标签，所有人都可以发表意见。维护者同意后，标签改为 `accepted`，并在 Issue 中写明要做什么、由谁来做；开始制作后，标签改为 `in progress`。
 
-### 一个提议的历程
+我们主要考虑这几点：提议是否适合这个项目，是否符合当地的真实情况，素材能否合法使用，以及能否长期维护。如果没有采纳，我们会说明原因；以后情况有变，也愿意重新考虑。意见不一致时，我们会先在 Issue 中争取达成共识；如果做不到，就由项目维护者决定，并说明理由。
 
-| 标签 | 含义 |
-|---|---|
-| `proposal` | 新提议，人人都可以发表意见。 |
-| `accepted` | 维护者已同意，Issue 中会写明要做什么、由谁来做。 |
-| `in progress` | 已有人着手制作。 |
-| *以“已完成”关闭* | 已经做好，Issue 中附有成果链接。 |
+### 新项目如何加入
 
-没有采纳的提议，我们会说明原因。这不是对想法本身的否定；情况有变时，可以重新打开。
-
-我们主要看四点：是否适合这个项目，是否忠于那个地方，素材能否合法使用，以及能否长期维护。
-
-意见不一致时，先在 Issue 中争取达成共识；无法达成时，由项目维护者决定，并写明理由。
-
-### 新项目加入
-
-一个项目要加入 UrbanSphere，应当：
-
-1. 研究与城市有关的问题，或人与智能体在城市中的问题；
-2. 至少有一位负责人；
-3. 能用一页纸向陌生人讲清楚；
-4. 遵守共同的[行为准则](CODE_OF_CONDUCT.md)和[视觉规范](brand/README.md)。
-
-新项目从[项目模板](templates/PROJECT_README.md)开始；有了可以展示的内容，就会出现在我们的首页上。
+UrbanSphere 欢迎研究城市，或研究城市中的人与智能体的项目。新项目至少要有一位负责人，并有一个页面向不了解它的人介绍清楚。它需要遵守共同的[行为准则](CODE_OF_CONDUCT.md)和[视觉规范](brand/README.md)，可以从[项目模板](templates/PROJECT_README.md)开始，并会在我们的首页上获得一张与其他项目同样大小的卡片。

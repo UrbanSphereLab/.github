@@ -1,18 +1,18 @@
 name: "Idea · 想法"
-description: "Suggest something new for this project. 为这个项目提出新想法。"
+description: "Suggest a new project, share an idea for one of ours, or offer to help. 提议新的项目、为现有项目出主意，或加入我们一起做。"
 labels: ["proposal"]
 body:
   - type: textarea
     id: idea
     attributes:
       label: "What is your idea? · 你的想法是什么？"
-      description: "A few clear sentences are enough. 几句话说清楚即可。"
+      description: "A few clear sentences are enough. 用几句话说清楚就可以。"
     validations:
       required: true
   - type: textarea
     id: why
     attributes:
-      label: "Who would it help, and how? · 对谁有帮助？有什么帮助？"
+      label: "Who would it help, and how? · 它对哪些人有帮助？"
     validations:
       required: true
   - type: textarea
@@ -27,6 +27,6 @@ body:
       options:
         - "Yes · 愿意"
         - "With some help · 需要一些帮助"
-        - "No, it is a suggestion · 不，只是建议"
+        - "No, this is just a suggestion · 暂不参与，只是提个建议"
     validations:
       required: true

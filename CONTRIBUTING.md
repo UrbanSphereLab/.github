@@ -2,33 +2,21 @@
 
 **English** · [简体中文](CONTRIBUTING_zh.md)
 
-UrbanSphere grows through people who know a place, a craft or a question better than we do. You do not have to write code to take part.
+UrbanSphere is a family of research projects about cities. Whether you work in research, design or development, or simply know a place very well, we are glad to have you with us.
 
 ## Where to start
 
-| You would like to… | Go to |
-|---|---|
-| suggest a city, a way to play, a task or a scene | the [forms of Code2City](https://github.com/UrbanSphereLab/Code2City/issues/new/choose) |
-| build something of your own around Code2City | the guide to [extended versions](https://github.com/UrbanSphereLab/Code2City/blob/main/docs/extended-versions.md) |
-| work with UrbanGround | its [official repository](https://github.com/UrbanGround/UrbanGround) |
-| ask, show or discuss something | the [discussions](https://github.com/UrbanSphereLab/Code2City/discussions) |
+Code2City is open to ideas today. You can [propose](https://github.com/UrbanSphereLab/Code2City/issues/new/choose) a city, a way to play, a task or a scene, or find out how to make [a version of your own](https://github.com/UrbanSphereLab/Code2City/blob/main/docs/extended-versions.md). For UrbanGround, please go to its [repository](https://github.com/UrbanGround/UrbanGround). If you would like to suggest a new project or help with one of the others, [tell us about it](https://github.com/UrbanSphereLab/.github/issues/new?template=idea.yml). For questions and conversation, there are the [discussions](https://github.com/UrbanSphereLab/Code2City/discussions).
 
-Every project has a guide of its own; where it says something different from this page, the project's guide counts.
+## How it works
 
-## How it goes
-
-1. **Look first.** Somebody may have had the same idea. If so, join in there.
-2. **Propose.** Fill in the form that fits. A few clear sentences and a picture are worth more than a long text.
-3. **Talk.** We ask, you ask, others add what they know.
-4. **Build.** Once a proposal is marked `accepted`, we agree with you who does what.
-
-How proposals are decided is described in [GOVERNANCE.md](GOVERNANCE.md).
+Before you write, please check whether somebody has already suggested something similar; if so, you can join in there. Otherwise, choose the form that fits and describe your idea in a few clear sentences, with a picture if you have one. We discuss it in the open. Once it is marked as `accepted`, we agree with you on who does what. [How UrbanSphere works](GOVERNANCE.md) explains how these decisions are made. Some projects have a guide of their own, which takes precedence over this page.
 
 ## What we ask of every contribution
 
-- **It is yours to give.** Send only what you made yourself or what is openly licensed, and say where it comes from.
-- **It respects people.** No portraits of real people without their consent, no personal data, no real company logos.
-- **It says how it was made.** Working with AI tools is welcome. Tell us which parts they made, and check the result yourself.
-- **One thing at a time.** One proposal, one topic. It gets an answer sooner.
+- Share only what you made yourself or what is openly licensed, and say where it comes from.
+- Leave out personal data, real company logos, and portraits of people who have not agreed to them.
+- You are welcome to use AI tools. Tell us which parts they made, and check the result yourself.
+- Keep to one topic per proposal, so that we can answer it sooner.
 
-English and Chinese are both fine, here and everywhere in UrbanSphere. Please read the [code of conduct](CODE_OF_CONDUCT.md).
+English and Chinese are both fine. Please read our [code of conduct](CODE_OF_CONDUCT.md) before you start.

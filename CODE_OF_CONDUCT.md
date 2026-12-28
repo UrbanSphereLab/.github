@@ -11,7 +11,7 @@ We want UrbanSphere to be a place where people from any city, field and level of
 - speak of cities and the people who live there with respect;
 - give credit to those whose work you build on.
 
-**Not here**
+**There is no place here for**
 - insults, harassment, threats or discrimination of any kind;
 - publishing private information about others;
 - advertising, recruiting or repeated off-topic posts.
