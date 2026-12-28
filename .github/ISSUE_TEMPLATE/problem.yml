@@ -1,5 +1,5 @@
 name: "Problem · 问题"
-description: "Something does not work or looks wrong. 有东西不能用，或看起来不对。"
+description: "Something does not work, or something on our pages is wrong. 功能无法使用，或页面内容有误。"
 labels: ["problem"]
 body:
   - type: textarea

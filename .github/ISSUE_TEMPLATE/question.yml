@@ -1,5 +1,5 @@
 name: "Question or feedback · 问题与反馈"
-description: "Ask about a project, or point out something that needs correcting. 询问项目情况，或指出需要改正的地方。"
+description: "Ask about a project, or tell us what you think of it. 询问项目情况，或告诉我们你的看法。"
 labels: ["question"]
 body:
   - type: textarea
