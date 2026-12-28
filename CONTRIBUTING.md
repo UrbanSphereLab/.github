@@ -2,7 +2,7 @@
 
 **English** · [简体中文](CONTRIBUTING_zh.md)
 
-Among the projects of UrbanSphere, Code2City is the one that is built together with its community. If you know a place well, have an idea for something to do there, or have noticed something that feels wrong, we would love to hear from you.
+Among the projects of UrbanSphere, Code2City is the one that is built together with its community. New cities, activities, tasks and scenes can all come from people outside our team.
 
 ## Taking part in Code2City
 
@@ -10,7 +10,7 @@ You can [propose](https://github.com/UrbanSphereLab/Code2City/issues/new/choose)
 
 ## Our other projects
 
-UrbanGround has its own [repository](https://github.com/UrbanGround/UrbanGround), where you can report problems and ask about its code. The other projects are developed by their own teams. If you would like to know more about one of them, you are welcome to [ask us](https://github.com/UrbanSphereLab/.github/issues/new?template=question.yml).
+UrbanGround has its own [repository](https://github.com/UrbanGround/UrbanGround), where you can report problems and ask about its code. The other projects are developed by their own teams. Questions about them can be asked [here](https://github.com/UrbanSphereLab/.github/issues/new?template=question.yml).
 
 ## What we ask of every contribution
 

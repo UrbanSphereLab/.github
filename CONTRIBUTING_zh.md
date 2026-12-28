@@ -2,7 +2,7 @@
 
 [English](CONTRIBUTING.md) · **简体中文**
 
-在 UrbanSphere 的各个项目中，Code2City 是与社区一起共创的项目。如果你熟悉某个地方，想到了有意思的玩法，或者发现哪里不太对劲，都欢迎告诉我们。
+在 UrbanSphere 的各个项目中，Code2City 是与社区一起共创的项目。新的城市、玩法、任务和场景，都可以来自社区。
 
 ## 参与 Code2City
 
@@ -10,7 +10,7 @@
 
 ## 其他项目
 
-UrbanGround 有自己的[仓库](https://github.com/UrbanGround/UrbanGround)，可以在那里反馈问题，或询问与代码有关的事情。其余项目由各自的团队开发，如果想进一步了解，欢迎[向我们提问](https://github.com/UrbanSphereLab/.github/issues/new?template=question.yml)。
+UrbanGround 有自己的[仓库](https://github.com/UrbanGround/UrbanGround)，可以在那里反馈问题，或询问与代码有关的事情。其余项目由各自的团队开发，相关问题可以[在这里提出](https://github.com/UrbanSphereLab/.github/issues/new?template=question.yml)。
 
 ## 对贡献内容的要求
 
