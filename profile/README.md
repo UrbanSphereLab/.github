@@ -28,7 +28,7 @@ Each picture leads to the repository of a project. [Code2City](https://code2city
 
 ## Build with us
 
-Code2City is open to ideas from everyone. Whether it is a new city, a new way to play or a detail that needs fixing, click a picture below and tell us about it. You do not need to write code.
+You are welcome to take part in any of our projects, or to [suggest a new one](https://github.com/UrbanSphereLab/.github/issues/new?template=idea.yml). Code2City is already collecting ideas: whether it is a new city, a new way to play or a detail that needs fixing, click a picture below and tell us about it. You do not need to write code.
 
 <p align="center">
   <a href="https://github.com/UrbanSphereLab/Code2City/issues/new?template=new-city.yml"><img src="https://raw.githubusercontent.com/UrbanSphereLab/Code2City/main/assets/add-city.webp" width="32.6%" alt="Propose a new city"></a>
