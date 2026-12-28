@@ -35,10 +35,10 @@ Cities are where people, places and machines meet. **UrbanSphere** is a family o
   </tr>
   <tr>
     <td width="50%" valign="middle">
-      <a href="https://github.com/UrbanSphereLab/UrbanGround"><img src="https://raw.githubusercontent.com/UrbanSphereLab/.github/main/brand/urbanground.png" width="100%" alt="UrbanGround: from local perception to spatial agency in a real-scale city"></a>
+      <a href="https://github.com/UrbanGround/UrbanGround"><img src="https://raw.githubusercontent.com/UrbanSphereLab/.github/main/brand/urbanground.png" width="100%" alt="UrbanGround: from local perception to spatial agency in a real-scale city"></a>
     </td>
     <td width="50%" valign="top">
-      <b><a href="https://github.com/UrbanSphereLab/UrbanGround">UrbanGround</a></b> · Released<br>
+      <b><a href="https://github.com/UrbanGround/UrbanGround">UrbanGround</a></b> · Released<br>
       Hong Kong at real scale, as a testing ground for multimodal agents: can they see, move and plan in a city?<br><br>
       <a href="https://urbanground.github.io/">Project page</a> ·
       <a href="https://github.com/UrbanGround/UrbanGround">Code</a>

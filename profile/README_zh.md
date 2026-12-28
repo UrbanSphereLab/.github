@@ -35,10 +35,10 @@
   </tr>
   <tr>
     <td width="50%" valign="middle">
-      <a href="https://github.com/UrbanSphereLab/UrbanGround/blob/main/README_zh.md"><img src="https://raw.githubusercontent.com/UrbanSphereLab/.github/main/brand/urbanground.png" width="100%" alt="UrbanGround：真实尺度城市中的感知与空间行动能力"></a>
+      <a href="https://github.com/UrbanGround/UrbanGround"><img src="https://raw.githubusercontent.com/UrbanSphereLab/.github/main/brand/urbanground.png" width="100%" alt="UrbanGround：真实尺度城市中的感知与空间行动能力"></a>
     </td>
     <td width="50%" valign="top">
-      <b><a href="https://github.com/UrbanSphereLab/UrbanGround/blob/main/README_zh.md">UrbanGround</a></b> · 已发布<br>
+      <b><a href="https://github.com/UrbanGround/UrbanGround">UrbanGround</a></b> · 已发布<br>
       真实尺度的香港，多模态智能体的试验场：它们能在城市里看懂环境、自如行动、合理规划吗？<br><br>
       <a href="https://urbanground.github.io/">项目主页</a> ·
       <a href="https://github.com/UrbanGround/UrbanGround">代码</a>
