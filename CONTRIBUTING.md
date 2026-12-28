@@ -1,16 +1,16 @@
-# Taking part in UrbanSphere
+# Taking part
 
 **English** · [简体中文](CONTRIBUTING_zh.md)
 
-UrbanSphere is a family of research projects about cities. Whether you work in research, design or development, or simply know a place very well, we are glad to have you with us.
+Among the projects of UrbanSphere, Code2City is the one that is built together with its community. If you know a place well, have an idea for something to do there, or have noticed something that feels wrong, we would love to hear from you.
 
-## Where to start
+## Taking part in Code2City
 
-Code2City is open to ideas today. You can [propose](https://github.com/UrbanSphereLab/Code2City/issues/new/choose) a city, a way to play, a task or a scene, or find out how to make [a version of your own](https://github.com/UrbanSphereLab/Code2City/blob/main/docs/extended-versions.md). For UrbanGround, please go to its [repository](https://github.com/UrbanGround/UrbanGround). If you would like to suggest a new project or help with one of the others, [tell us about it](https://github.com/UrbanSphereLab/.github/issues/new?template=idea.yml). For questions and conversation, there are the [discussions](https://github.com/UrbanSphereLab/Code2City/discussions).
+You can [propose](https://github.com/UrbanSphereLab/Code2City/issues/new/choose) a city, a way to play, a task or a scene, or find out how to make [a version of your own](https://github.com/UrbanSphereLab/Code2City/blob/main/docs/extended-versions.md). The [guide of Code2City](https://github.com/UrbanSphereLab/Code2City/blob/main/docs/CONTRIBUTING.md) explains what each of these needs and what happens after you have sent it. For questions and conversation, there are the [discussions](https://github.com/UrbanSphereLab/Code2City/discussions).
 
-## How it works
+## Our other projects
 
-Before you write, please check whether somebody has already suggested something similar; if so, you can join in there. Otherwise, choose the form that fits and describe your idea in a few clear sentences, with a picture if you have one. We discuss it in the open. Once it is marked as `accepted`, we agree with you on who does what. [How UrbanSphere works](GOVERNANCE.md) explains how these decisions are made. Some projects have a guide of their own, which takes precedence over this page.
+UrbanGround has its own [repository](https://github.com/UrbanGround/UrbanGround), where you can report problems and ask about its code. The other projects are developed by their own teams. If you would like to know more about one of them, you are welcome to [ask us](https://github.com/UrbanSphereLab/.github/issues/new?template=question.yml).
 
 ## What we ask of every contribution
 

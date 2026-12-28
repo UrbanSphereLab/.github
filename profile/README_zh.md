@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="#项目"><img src="https://raw.githubusercontent.com/UrbanSphereLab/.github/main/brand/b-projects.png" height="40" alt="项目"></a>
-  <a href="#参与共建"><img src="https://raw.githubusercontent.com/UrbanSphereLab/.github/main/brand/b-build.png" height="40" alt="参与共建"></a>
+  <a href="#参与-code2city-共创"><img src="https://raw.githubusercontent.com/UrbanSphereLab/.github/main/brand/b-build.png" height="40" alt="参与 Code2City 共创"></a>
   <a href="https://github.com/UrbanSphereLab/Code2City/discussions"><img src="https://raw.githubusercontent.com/UrbanSphereLab/.github/main/brand/b-talk.png" height="40" alt="讨论区"></a>
   <a href="https://github.com/UrbanSphereLab/.github/blob/main/profile/README.md"><img src="https://raw.githubusercontent.com/UrbanSphereLab/.github/main/brand/b-lang_zh.png" height="40" alt="English"></a>
 </p>
@@ -21,14 +21,14 @@
   <a href="https://github.com/UrbanSphereLab/UrbanBlender/blob/main/docs/README_zh.md"><img src="https://raw.githubusercontent.com/UrbanSphereLab/.github/main/brand/cards/urbanblender.webp" width="49.2%" alt="UrbanBlender：即将推出"></a>
   <a href="https://github.com/UrbanSphereLab/UrbanSimulation/blob/main/docs/README_zh.md"><img src="https://raw.githubusercontent.com/UrbanSphereLab/.github/main/brand/cards/urbansimulation.webp" width="49.2%" alt="UrbanSimulation：即将推出"></a>
   <a href="https://github.com/UrbanSphereLab/Urban-Last-Exam/blob/main/docs/README_zh.md"><img src="https://raw.githubusercontent.com/UrbanSphereLab/.github/main/brand/cards/urban-last-exam.webp" width="49.2%" alt="Urban Last Exam：即将推出"></a>
-  <a href="https://github.com/UrbanSphereLab/.github/issues/new?template=idea.yml"><img src="https://raw.githubusercontent.com/UrbanSphereLab/.github/main/brand/cards/your-idea.webp" width="49.2%" alt="你的想法：提议一个新项目，或加入现有项目"></a>
+  <a href="https://github.com/orgs/UrbanSphereLab/repositories"><img src="https://raw.githubusercontent.com/UrbanSphereLab/.github/main/brand/cards/more.webp" width="49.2%" alt="更多项目：UrbanSphere 会不断壮大"></a>
 </p>
 
 点击图片即可进入各个项目的仓库。[Code2City](https://code2city.pages.dev/) 现在就可以在浏览器里游玩，[UrbanGround](https://urbanground.github.io/) 已经公开代码，其他项目也会陆续发布。
 
-## 参与共建
+## 参与 Code2City 共创
 
-欢迎参与任何一个项目，也欢迎[提议新的项目](https://github.com/UrbanSphereLab/.github/issues/new?template=idea.yml)。Code2City 目前已经开始征集想法，无论你想到的是一座新城市、一种新玩法，还是发现了需要改正的细节，都可以点击下面的图片告诉我们。不会写代码也没关系。
+Code2City 是一个开放共创的项目。无论你想到的是一座新城市、一种新玩法，还是发现了需要改正的细节，都可以点击下面的图片告诉我们。不会写代码也没关系。
 
 <p align="center">
   <a href="https://github.com/UrbanSphereLab/Code2City/issues/new?template=new-city.yml"><img src="https://raw.githubusercontent.com/UrbanSphereLab/Code2City/main/assets/add-city.webp" width="32.6%" alt="提议一座新城市"></a>
@@ -39,7 +39,7 @@
   <a href="https://github.com/UrbanSphereLab/Code2City/issues/new?template=problem.yml"><img src="https://raw.githubusercontent.com/UrbanSphereLab/Code2City/main/assets/add-fix.webp" width="32.6%" alt="反馈需要改正的地方"></a>
 </p>
 
-想在动手之前多了解一些，可以看看[参与指南](https://github.com/UrbanSphereLab/.github/blob/main/CONTRIBUTING_zh.md)、[UrbanSphere 如何运作](https://github.com/UrbanSphereLab/.github/blob/main/GOVERNANCE.md#简体中文)和[行为准则](https://github.com/UrbanSphereLab/.github/blob/main/CODE_OF_CONDUCT.md)。
+想在动手之前多了解一些，可以看看[参与指南](https://github.com/UrbanSphereLab/Code2City/blob/main/docs/CONTRIBUTING_zh.md)、[提议如何采纳](https://github.com/UrbanSphereLab/.github/blob/main/GOVERNANCE.md#简体中文)和[行为准则](https://github.com/UrbanSphereLab/.github/blob/main/CODE_OF_CONDUCT.md)。
 
 ## 社区
 

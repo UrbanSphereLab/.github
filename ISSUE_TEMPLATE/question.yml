@@ -1,0 +1,20 @@
+name: "Question or feedback · 问题与反馈"
+description: "Ask about a project, or point out something that needs correcting. 询问项目情况，或指出需要改正的地方。"
+labels: ["question"]
+body:
+  - type: textarea
+    id: message
+    attributes:
+      label: "What would you like to ask or tell us? · 你想问什么，或想告诉我们什么？"
+      description: "A few clear sentences are enough. 用几句话说清楚就可以。"
+    validations:
+      required: true
+  - type: input
+    id: project
+    attributes:
+      label: "Which project is it about? · 与哪个项目有关？"
+  - type: textarea
+    id: more
+    attributes:
+      label: "Pictures and links · 图片和链接"
+      description: "Please say where they come from. 请注明来源。"

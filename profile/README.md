@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="#projects"><img src="https://raw.githubusercontent.com/UrbanSphereLab/.github/main/brand/b-projects.png" height="40" alt="Projects"></a>
-  <a href="#build-with-us"><img src="https://raw.githubusercontent.com/UrbanSphereLab/.github/main/brand/b-build.png" height="40" alt="Build with us"></a>
+  <a href="#build-code2city-with-us"><img src="https://raw.githubusercontent.com/UrbanSphereLab/.github/main/brand/b-build.png" height="40" alt="Build Code2City with us"></a>
   <a href="https://github.com/UrbanSphereLab/Code2City/discussions"><img src="https://raw.githubusercontent.com/UrbanSphereLab/.github/main/brand/b-talk.png" height="40" alt="Discussions"></a>
   <a href="https://github.com/UrbanSphereLab/.github/blob/main/profile/README_zh.md"><img src="https://raw.githubusercontent.com/UrbanSphereLab/.github/main/brand/b-lang.png" height="40" alt="简体中文"></a>
 </p>
@@ -21,14 +21,14 @@
   <a href="https://github.com/UrbanSphereLab/UrbanBlender"><img src="https://raw.githubusercontent.com/UrbanSphereLab/.github/main/brand/cards/urbanblender.webp" width="49.2%" alt="UrbanBlender: coming soon"></a>
   <a href="https://github.com/UrbanSphereLab/UrbanSimulation"><img src="https://raw.githubusercontent.com/UrbanSphereLab/.github/main/brand/cards/urbansimulation.webp" width="49.2%" alt="UrbanSimulation: coming soon"></a>
   <a href="https://github.com/UrbanSphereLab/Urban-Last-Exam"><img src="https://raw.githubusercontent.com/UrbanSphereLab/.github/main/brand/cards/urban-last-exam.webp" width="49.2%" alt="Urban Last Exam: coming soon"></a>
-  <a href="https://github.com/UrbanSphereLab/.github/issues/new?template=idea.yml"><img src="https://raw.githubusercontent.com/UrbanSphereLab/.github/main/brand/cards/your-idea.webp" width="49.2%" alt="Your idea: suggest a project, or join one of ours"></a>
+  <a href="https://github.com/orgs/UrbanSphereLab/repositories"><img src="https://raw.githubusercontent.com/UrbanSphereLab/.github/main/brand/cards/more.webp" width="49.2%" alt="More to come: UrbanSphere keeps growing"></a>
 </p>
 
 Each picture leads to the repository of a project. [Code2City](https://code2city.pages.dev/) can already be played in your browser, and [UrbanGround](https://urbanground.github.io/) has released its code. The other projects will follow.
 
-## Build with us
+## Build Code2City with us
 
-You are welcome to take part in any of our projects, or to [suggest a new one](https://github.com/UrbanSphereLab/.github/issues/new?template=idea.yml). Code2City is already collecting ideas: whether it is a new city, a new way to play or a detail that needs fixing, click a picture below and tell us about it. You do not need to write code.
+Code2City is made to be built together. Whether it is a new city, a new way to play or a detail that needs fixing, click a picture below and tell us about it. You do not need to write code.
 
 <p align="center">
   <a href="https://github.com/UrbanSphereLab/Code2City/issues/new?template=new-city.yml"><img src="https://raw.githubusercontent.com/UrbanSphereLab/Code2City/main/assets/add-city.webp" width="32.6%" alt="Propose a new city"></a>
@@ -39,7 +39,7 @@ You are welcome to take part in any of our projects, or to [suggest a new one](h
   <a href="https://github.com/UrbanSphereLab/Code2City/issues/new?template=problem.yml"><img src="https://raw.githubusercontent.com/UrbanSphereLab/Code2City/main/assets/add-fix.webp" width="32.6%" alt="Report something to put right"></a>
 </p>
 
-If you would like to know more before you start, see [how to take part](https://github.com/UrbanSphereLab/.github/blob/main/CONTRIBUTING.md), [how UrbanSphere works](https://github.com/UrbanSphereLab/.github/blob/main/GOVERNANCE.md) and our [code of conduct](https://github.com/UrbanSphereLab/.github/blob/main/CODE_OF_CONDUCT.md).
+If you would like to know more before you start, see [how to take part](https://github.com/UrbanSphereLab/Code2City/blob/main/docs/CONTRIBUTING.md), [how we decide on proposals](https://github.com/UrbanSphereLab/.github/blob/main/GOVERNANCE.md) and our [code of conduct](https://github.com/UrbanSphereLab/.github/blob/main/CODE_OF_CONDUCT.md).
 
 ## Community
 

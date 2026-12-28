@@ -1,16 +1,16 @@
-# 参与 UrbanSphere
+# 参与共创
 
 [English](CONTRIBUTING.md) · **简体中文**
 
-UrbanSphere 由一系列以城市为主题的研究项目组成。无论你从事研究、设计或开发，还是对某个地方特别熟悉，都欢迎加入我们。
+在 UrbanSphere 的各个项目中，Code2City 是与社区一起共创的项目。如果你熟悉某个地方，想到了有意思的玩法，或者发现哪里不太对劲，都欢迎告诉我们。
 
-## 从哪里开始
+## 参与 Code2City
 
-Code2City 目前已经面向所有人征集想法。你可以[提议](https://github.com/UrbanSphereLab/Code2City/issues/new/choose)一座城市、一种玩法、一个任务或一处场景，也可以了解怎样制作[自己的版本](https://github.com/UrbanSphereLab/Code2City/blob/main/docs/extended-versions_zh.md)。关于 UrbanGround，请前往它的[仓库](https://github.com/UrbanGround/UrbanGround)。如果你想提议新的项目，或者参与其他项目，欢迎[告诉我们](https://github.com/UrbanSphereLab/.github/issues/new?template=idea.yml)。提问和交流，可以到[讨论区](https://github.com/UrbanSphereLab/Code2City/discussions)。
+你可以[提议](https://github.com/UrbanSphereLab/Code2City/issues/new/choose)一座城市、一种玩法、一个任务或一处场景，也可以了解怎样制作[自己的版本](https://github.com/UrbanSphereLab/Code2City/blob/main/docs/extended-versions_zh.md)。每一类需要准备什么、提交之后如何进行，[Code2City 参与指南](https://github.com/UrbanSphereLab/Code2City/blob/main/docs/CONTRIBUTING_zh.md)里都有说明。提问和交流，可以到[讨论区](https://github.com/UrbanSphereLab/Code2City/discussions)。
 
-## 参与流程
+## 其他项目
 
-提交之前，请先看看是否已经有人提过类似的想法，如果有，可以直接加入讨论。没有的话，请选择合适的表单，用几句话把想法说清楚，附上图片更好。每个提议都会公开讨论，标记为 `accepted`（已采纳）后，我们再与你商定如何分工。具体的决定方式，可以看看 [UrbanSphere 如何运作](GOVERNANCE.md#简体中文)。有些项目有自己的指南，如有不同，以项目指南为准。
+UrbanGround 有自己的[仓库](https://github.com/UrbanGround/UrbanGround)，可以在那里反馈问题，或询问与代码有关的事情。其余项目由各自的团队开发，如果想进一步了解，欢迎[向我们提问](https://github.com/UrbanSphereLab/.github/issues/new?template=question.yml)。
 
 ## 对贡献内容的要求
 
