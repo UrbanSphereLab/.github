@@ -1,0 +1,21 @@
+name: "Problem · 问题"
+description: "Something does not work or looks wrong. 有东西不能用，或看起来不对。"
+labels: ["problem"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: "What happened? · 发生了什么？"
+      description: "A picture helps a lot. 附上截图会很有帮助。"
+    validations:
+      required: true
+  - type: textarea
+    id: how
+    attributes:
+      label: "How can we see it ourselves? · 怎样才能重现？"
+      placeholder: "1. …\n2. …"
+  - type: input
+    id: where
+    attributes:
+      label: "Browser and computer · 浏览器和电脑"
+      placeholder: "Chrome on a Mac · Mac 上的 Chrome"
