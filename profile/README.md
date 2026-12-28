@@ -4,7 +4,6 @@
 
 <p align="center">
   <a href="#projects"><img src="https://raw.githubusercontent.com/UrbanSphereLab/.github/main/brand/b-projects.png" height="40" alt="Projects"></a>
-  <a href="#build-code2city-with-us"><img src="https://raw.githubusercontent.com/UrbanSphereLab/.github/main/brand/b-build.png" height="40" alt="Build Code2City with us"></a>
   <a href="https://github.com/UrbanSphereLab/Code2City/discussions"><img src="https://raw.githubusercontent.com/UrbanSphereLab/.github/main/brand/b-talk.png" height="40" alt="Discussions"></a>
   <a href="https://github.com/UrbanSphereLab/.github/blob/main/profile/README_zh.md"><img src="https://raw.githubusercontent.com/UrbanSphereLab/.github/main/brand/b-lang.png" height="40" alt="简体中文"></a>
 </p>
@@ -26,24 +25,9 @@
 
 [Code2City](https://code2city.pages.dev/) can already be played in your browser, and [UrbanGround](https://urbanground.github.io/) has released its code. The other projects will follow.
 
-## Build Code2City with us
-
-Code2City grows with its community. Bring a city you know, a new way to play, a task or a scene, or create a version of your own.
-
-<p align="center">
-  <a href="https://github.com/UrbanSphereLab/Code2City/issues/new?template=new-city.yml"><img src="https://raw.githubusercontent.com/UrbanSphereLab/Code2City/main/assets/add-city.webp" width="32.6%" alt="Propose a new city"></a>
-  <a href="https://github.com/UrbanSphereLab/Code2City/issues/new?template=gameplay.yml"><img src="https://raw.githubusercontent.com/UrbanSphereLab/Code2City/main/assets/add-play.webp" width="32.6%" alt="Propose a way to play"></a>
-  <a href="https://github.com/UrbanSphereLab/Code2City/issues/new?template=city-task.yml"><img src="https://raw.githubusercontent.com/UrbanSphereLab/Code2City/main/assets/add-task.webp" width="32.6%" alt="Propose a city task"></a>
-  <a href="https://github.com/UrbanSphereLab/Code2City/issues/new?template=scene.yml"><img src="https://raw.githubusercontent.com/UrbanSphereLab/Code2City/main/assets/add-scene.webp" width="32.6%" alt="Propose a scene or a place"></a>
-  <a href="https://github.com/UrbanSphereLab/Code2City/issues/new?template=extended-version.yml"><img src="https://raw.githubusercontent.com/UrbanSphereLab/Code2City/main/assets/add-version.webp" width="32.6%" alt="Create a version of your own"></a>
-  <a href="https://github.com/UrbanSphereLab/Code2City/issues/new?template=problem.yml"><img src="https://raw.githubusercontent.com/UrbanSphereLab/Code2City/main/assets/add-fix.webp" width="32.6%" alt="Report something to put right"></a>
-</p>
-
-The [guide to taking part](https://github.com/UrbanSphereLab/Code2City/blob/main/docs/CONTRIBUTING.md) has the details, along with [how we decide on proposals](https://github.com/UrbanSphereLab/.github/blob/main/GOVERNANCE.md) and our [code of conduct](https://github.com/UrbanSphereLab/.github/blob/main/CODE_OF_CONDUCT.md).
-
 ## Community
 
-Questions, screenshots and ideas are welcome in the [discussions](https://github.com/UrbanSphereLab/Code2City/discussions), in English or Chinese. For everything else, see [getting help](https://github.com/UrbanSphereLab/.github/blob/main/SUPPORT.md).
+Questions and conversation are welcome in the [discussions](https://github.com/UrbanSphereLab/Code2City/discussions), in English or Chinese. For everything else, see [getting help](https://github.com/UrbanSphereLab/.github/blob/main/SUPPORT.md).
 
 <!-- WECHAT (show when the picture is there)
 <p>

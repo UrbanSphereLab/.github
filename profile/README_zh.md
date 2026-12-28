@@ -4,7 +4,6 @@
 
 <p align="center">
   <a href="#项目"><img src="https://raw.githubusercontent.com/UrbanSphereLab/.github/main/brand/b-projects.png" height="40" alt="项目"></a>
-  <a href="#参与-code2city-共创"><img src="https://raw.githubusercontent.com/UrbanSphereLab/.github/main/brand/b-build.png" height="40" alt="参与 Code2City 共创"></a>
   <a href="https://github.com/UrbanSphereLab/Code2City/discussions"><img src="https://raw.githubusercontent.com/UrbanSphereLab/.github/main/brand/b-talk.png" height="40" alt="讨论区"></a>
   <a href="https://github.com/UrbanSphereLab/.github/blob/main/profile/README.md"><img src="https://raw.githubusercontent.com/UrbanSphereLab/.github/main/brand/b-lang_zh.png" height="40" alt="English"></a>
 </p>
@@ -26,24 +25,9 @@
 
 [Code2City](https://code2city.pages.dev/) 现在就可以在浏览器里游玩，[UrbanGround](https://urbanground.github.io/) 已经公开代码，其他项目也会陆续发布。
 
-## 参与 Code2City 共创
-
-Code2City 向所有人开放共创。你可以带来一座熟悉的城市、一种新的玩法、一个任务或一处场景，也可以在它的基础上做出自己的版本。
-
-<p align="center">
-  <a href="https://github.com/UrbanSphereLab/Code2City/issues/new?template=new-city.yml"><img src="https://raw.githubusercontent.com/UrbanSphereLab/Code2City/main/assets/add-city.webp" width="32.6%" alt="提议一座新城市"></a>
-  <a href="https://github.com/UrbanSphereLab/Code2City/issues/new?template=gameplay.yml"><img src="https://raw.githubusercontent.com/UrbanSphereLab/Code2City/main/assets/add-play.webp" width="32.6%" alt="提议一种新玩法"></a>
-  <a href="https://github.com/UrbanSphereLab/Code2City/issues/new?template=city-task.yml"><img src="https://raw.githubusercontent.com/UrbanSphereLab/Code2City/main/assets/add-task.webp" width="32.6%" alt="提议一个城市任务"></a>
-  <a href="https://github.com/UrbanSphereLab/Code2City/issues/new?template=scene.yml"><img src="https://raw.githubusercontent.com/UrbanSphereLab/Code2City/main/assets/add-scene.webp" width="32.6%" alt="提议一处场景或地点"></a>
-  <a href="https://github.com/UrbanSphereLab/Code2City/issues/new?template=extended-version.yml"><img src="https://raw.githubusercontent.com/UrbanSphereLab/Code2City/main/assets/add-version.webp" width="32.6%" alt="制作自己的版本"></a>
-  <a href="https://github.com/UrbanSphereLab/Code2City/issues/new?template=problem.yml"><img src="https://raw.githubusercontent.com/UrbanSphereLab/Code2City/main/assets/add-fix.webp" width="32.6%" alt="反馈需要改正的地方"></a>
-</p>
-
-更多说明见[参与指南](https://github.com/UrbanSphereLab/Code2City/blob/main/docs/CONTRIBUTING_zh.md)、[提议如何采纳](https://github.com/UrbanSphereLab/.github/blob/main/GOVERNANCE.md#简体中文)和[行为准则](https://github.com/UrbanSphereLab/.github/blob/main/CODE_OF_CONDUCT.md)。
-
 ## 社区
 
-提问、分享截图和交流想法，都可以在[讨论区](https://github.com/UrbanSphereLab/Code2City/discussions)进行，中英文均可。其他事项请见[获取帮助](https://github.com/UrbanSphereLab/.github/blob/main/SUPPORT.md)。
+提问和交流都可以在[讨论区](https://github.com/UrbanSphereLab/Code2City/discussions)进行，中英文均可。其他事项请见[获取帮助](https://github.com/UrbanSphereLab/.github/blob/main/SUPPORT.md)。
 
 <!-- WECHAT（有了二维码图片后显示）
 <p>
